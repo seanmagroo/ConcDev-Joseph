@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.zip
+.idea/
+.vscode/
+*.iml
