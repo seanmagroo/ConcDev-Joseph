@@ -50,4 +50,7 @@ Concurrent Development - Lab 1
 7. Expected Results
 
     helloThreads.cpp uses a semaphore to print the message of the first task before printing the message of the second task
-    mutualEx.cpp creates 100 threads which increment one variable 1000 times. A semaphore is used to make sure only one thread can update it at one time and the final result should be 100000 
+    mutualEx.cpp creates 100 threads which increment one variable 1000 times. A semaphore is used to make sure only one thread can update it at one time and the final result should be 100000  
+## GitHub Repository 
+ 
+https://github.com/seanmagroo/ConcDev-Joseph

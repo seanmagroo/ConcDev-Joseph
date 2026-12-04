@@ -40,4 +40,7 @@ Concurrent Development - Lab 6
 
 7. Expected Results
 
-50 producers threads produce total of 500 events consumed by 50 consumers. Semaphores used to stop the buffer from exceeding capacity of 20 and multiple threads from updating buffer at the same time. No deadlock should occur
+50 producers threads produce total of 500 events consumed by 50 consumers. Semaphores used to stop the buffer from exceeding capacity of 20 and multiple threads from updating buffer at the same time. No deadlock should occur 
+## GitHub Repository 
+ 
+https://github.com/seanmagroo/ConcDev-Joseph

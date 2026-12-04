@@ -38,4 +38,7 @@ README - documentation
 
 7. Expected Results
 
-The 10 go routines should be completed inn part A before any of the go routines for part B begin. Mutex used to protect the counter shared between all routines and semaphore is used to control the access through the barrier
+The 10 go routines should be completed inn part A before any of the go routines for part B begin. Mutex used to protect the counter shared between all routines and semaphore is used to control the access through the barrier 
+## GitHub Repository 
+ 
+https://github.com/seanmagroo/ConcDev-Joseph

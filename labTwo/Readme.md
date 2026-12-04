@@ -49,4 +49,7 @@ Concurrent Development - Lab 2
     mutex.go and atomic.go should return 10000
     signalling.go should complete both of part A before any of Part B starts
     sem-ex.go returns 64 integers in an array
-    semaphore.go should execute 20 tasks, a max of 5 dhould be running at one time
+    semaphore.go should execute 20 tasks, a max of 5 dhould be running at one time 
+## GitHub Repository 
+ 
+https://github.com/seanmagroo/ConcDev-Joseph

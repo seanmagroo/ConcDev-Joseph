@@ -34,4 +34,7 @@ Concurrent Development - Lab 5
 
 7. Expected Results
 
-All 5 philosophers should be able to eat and think indefinitely without deadlock occurring.
+All 5 philosophers should be able to eat and think indefinitely without deadlock occurring. 
+## GitHub Repository 
+ 
+https://github.com/seanmagroo/ConcDev-Joseph
